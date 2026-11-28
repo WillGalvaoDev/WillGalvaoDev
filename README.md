@@ -4,7 +4,7 @@
 
 ---
 
-I build web applications and workflow automation, from accessible interfaces to APIs and database workflows. My professional experience includes Vue.js interfaces connected to the TOTVS Protheus ERP for workplace safety and maintenance teams. I’m currently pursuing postgraduate studies in Artificial Intelligence and Software Engineering.
+I build web applications and workflow automation, from accessible interfaces to APIs and database workflows. My professional experience includes Vue.js interfaces connected to the TOTVS Protheus ERP for workplace safety and maintenance teams. I’m currently pursuing postgraduate studies in Artificial Intelligence and Intelligent Systems.
 
 ## Featured projects
 
@@ -34,7 +34,7 @@ A responsive landing page built from brand research through implementation. I us
 <details>
 <summary>Perfil e projetos selecionados</summary>
 
-Sou desenvolvedor full-stack com experiência em interfaces Vue.js integradas ao ERP TOTVS Protheus, atendendo equipes de segurança do trabalho e manutenção. Curso duas pós-graduações, em Inteligência Artificial e em Engenharia de Software.
+Sou desenvolvedor full-stack com experiência em interfaces Vue.js integradas ao ERP TOTVS Protheus, atendendo equipes de segurança do trabalho e manutenção. Curso duas pós-graduações, em Inteligência Artificial e em Sistemas Inteligentes.
 
 - **[Orgânicos Méier](https://github.com/WillGalvaoDev/organicos-meier)** · Plataforma de compras coletivas com reservas, prazos de pagamento e estornos.
 - **[DocScan](https://github.com/WillGalvaoDev/node-invoice-reader)** · API de processamento de DANFE com idempotência por chave de acesso e atualizações transacionais de estoque.
